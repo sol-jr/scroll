@@ -1,0 +1,82 @@
+/* what does clamp() do 
+and inset  */
+
+* {
+    margin: 0;
+    padding: 0;
+    border-box: 0;
+
+}
+
+:root {
+    --mist: #e8ecf1
+}
+
+body {
+    color: var(--mist)
+}
+
+.scroll-track {
+    height: 600vh;
+    position: relative;
+
+}
+
+.stage {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+video {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    filter: brightness(.75) saturate(1.1);
+}
+
+.caption {
+    z-index: 2;
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0 7vw;
+    opacity: 0;
+
+}
+
+.caption>* {
+    max-width: 86vw;
+}
+
+.active {
+    opacity: 1;
+}
+
+.eyebrow {
+    letter-spacing: .42em;
+    font-size: uppercase;
+
+}
+
+h2 {
+    font-size: clamp(2rem, 6vw, 4.4rem);
+}
+
+.progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 2px;
+    width: 0%;
+    z-index: 5;
+    background-color: red;
+}
