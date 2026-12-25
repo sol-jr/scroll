@@ -18,13 +18,13 @@ body {
 
 .scroll-track {
     height: 600vh;
-    position: relative;
+    /* position: relative; */
 
 }
 
 .stage {
-    position: sticky;
-    top: 0;
+    /* position: sticky; */
+    /* top: 0; */
     height: 100vh;
     width: 100%;
     display: flex;
