@@ -32,12 +32,12 @@ body {
 }
 
 video {
-    position: absolute;
+    /* position: absolute;
     inset: 0;
     height: 100%;
     width: 100%;
     object-fit: cover;
-    filter: brightness(.75) saturate(1.1);
+    filter: brightness(.75) saturate(1.1); */
 }
 
 .caption {
