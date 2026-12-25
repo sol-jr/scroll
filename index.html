@@ -1,34 +1,36 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Scroll Video Animation</title>
 
-    <!-- <link rel="stylesheet" href="style.css"> -->
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <title>iPhone Video Test</title>
 
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: white;
+        }
+
+        video {
+            display: block;
+            width: 100%;
+            height: 300px;
+            background: red;
+            object-fit: contain;
+        }
+    </style>
 </head>
 
 <body>
 
-    <div class="progress"></div>
+    <h1>Video Test</h1>
 
-    <div class="scroll-track">
-        <div class="stage">test
-          
-            
-             <video width="100px"  preload="auto">
-                <source src="b2.mp4">
-                <source src="b1.mp4">
-                 
-            </video>
+    <video controls playsinline muted>
+        <source src="./b2.mp4" type="video/mp4">
+    </video>
 
-        </div>
-        <img src='https://picsum.photos/200/300'/>
-    </div>
-    <!-- <script src="app.js"></script> -->
-<body/>
+</body>
 </html>
